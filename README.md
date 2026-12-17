@@ -217,6 +217,10 @@ restart Home Assistant.
 
 ## Configuration
 
+Using the smart1 CSV portal API does not require a separate license or a
+Portal Premium subscription. You still need a personal API key with access to
+your installation.
+
 1. In Home Assistant, open **Settings → Devices & services**.
 2. Select **Add integration** and search for **smart1 EMS**.
 3. Enter your personal API key from the smart1 portal. The field is masked and
@@ -272,6 +276,14 @@ The integration also imports up to 365 days of hourly external power statistics
 for photovoltaic production, signed grid power (consumption minus return to
 grid) and signed battery power (discharge minus charge). It never backfills or
 overwrites Recorder-owned statistics of the live power entities.
+
+According to smart1's customer notice, starting January 1, 2027, the portal
+retains five-minute detail data for 12 months for installations without an
+active Premium subscription. The integration requests up to 365 days of
+history, subject to what the portal still makes available through the API.
+Monthly and yearly totals cannot replace the detail needed for hourly
+statistics. Statistics already imported into Home Assistant are unaffected
+by the portal's retention limit.
 
 Select the desired statistic manually under **Power / Power sources** in the
 Energy Dashboard settings. The integration does not change this preference
