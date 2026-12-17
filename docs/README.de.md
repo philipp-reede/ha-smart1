@@ -219,6 +219,10 @@ Marketplace.
 
 ## Einrichtung
 
+Für die Nutzung der smart1 CSV-Portal-API ist weder eine Zusatzlizenz noch ein
+Portal-Premium-Abo nötig. Du benötigst weiterhin einen persönlichen
+API-Schlüssel mit Zugriff auf deine Anlage.
+
 1. **Einstellungen → Geräte & Dienste** öffnen.
 2. **Integration hinzufügen** wählen und nach **smart1 EMS** suchen.
 3. Den persönlichen API-Schlüssel aus dem smart1 Portal eingeben. Das Feld ist
@@ -277,6 +281,13 @@ Leistungsstatistiken für PV-Erzeugung, signierte Netzleistung (Bezug minus
 Einspeisung) und signierte Batterieleistung (Entladung minus Ladung). Sie
 befüllt oder überschreibt dabei niemals Recorder-eigene Statistiken der
 Live-Leistungsentitäten.
+
+Laut smart1-Kundeninformation hält das Portal ab dem 1. Januar 2027 für Anlagen
+ohne aktives Premium-Abo die 5-Minuten-Detaildaten zwölf Monate vor. Die
+Integration fragt bis zu 365 Tage Historie ab, soweit das Portal die Daten
+noch über die API bereitstellt. Monats- und Jahreswerte liefern nicht die
+für Stundenstatistiken nötigen Details. Bereits in Home Assistant importierte
+Statistiken bleiben von der Aufbewahrungsfrist des Portals unberührt.
 
 Die gewünschte Statistik wird in den Einstellungen des Energy Dashboards unter
 **Leistung / Stromquellen** manuell ausgewählt. Die Integration ändert diese
@@ -338,6 +349,8 @@ Integrationsdiagnose Zugangsdaten, Kennungen und Messwerte gezielt entfernt.
 
 ## Bekannte Einschränkungen
 
+- In der getesteten Anlage konnte der M-TEC Energy Hero mit Softwareversion
+  `1.28.59` nur eine Wallbox gleichzeitig verwalten.
 - Die Verfügbarkeit der Daten hängt vom smart1 CSV-Portal ab.
 - Wechselrichterdiagnosen benötigen die optionalen Endpunkte für
   Wechselrichter-Metadaten und detaillierte Photovoltaikdaten. Stellt ein Portal
