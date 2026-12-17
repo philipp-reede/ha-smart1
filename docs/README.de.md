@@ -338,6 +338,8 @@ Integrationsdiagnose Zugangsdaten, Kennungen und Messwerte gezielt entfernt.
 
 ## Bekannte Einschränkungen
 
+- In der getesteten Anlage konnte der M-TEC Energy Hero mit Softwareversion
+  `1.28.59` nur eine Wallbox gleichzeitig verwalten.
 - Die Verfügbarkeit der Daten hängt vom smart1 CSV-Portal ab.
 - Wechselrichterdiagnosen benötigen die optionalen Endpunkte für
   Wechselrichter-Metadaten und detaillierte Photovoltaikdaten. Stellt ein Portal

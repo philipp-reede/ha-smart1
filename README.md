@@ -338,6 +338,8 @@ redact credentials, identifiers and measurements.
 
 ## Known limitations
 
+- In the tested installation, the M-TEC Energy Hero with software `1.28.59`
+  could manage only one wallbox at a time.
 - The smart1 CSV portal is a cloud dependency and controls data availability.
 - Inverter diagnostics depend on the optional inverter metadata and detailed
   photovoltaic endpoints. If a portal does not expose them, all other devices
