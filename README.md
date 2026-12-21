@@ -277,9 +277,12 @@ for photovoltaic production, signed grid power (consumption minus return to
 grid) and signed battery power (discharge minus charge). It never backfills or
 overwrites Recorder-owned statistics of the live power entities.
 
-According to smart1's customer notice, starting January 1, 2027, the portal
-retains five-minute detail data for 12 months for installations without an
-active Premium subscription. The integration requests up to 365 days of
+According to smart1's customer notice and subsequent clarification, starting
+January 1, 2027, the portal retains five-minute detail data for 12 months both
+without a Premium subscription and with Portal Premium Basic. Smart1 expects
+historical PV daily totals to remain accessible after the Premium Basic
+subscription expires; this has not yet been verified in practice.
+The integration requests up to 365 days of
 history, subject to what the portal still makes available through the API.
 Monthly and yearly totals cannot replace the detail needed for hourly
 statistics. Statistics already imported into Home Assistant are unaffected

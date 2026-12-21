@@ -282,8 +282,11 @@ Einspeisung) und signierte Batterieleistung (Entladung minus Ladung). Sie
 befüllt oder überschreibt dabei niemals Recorder-eigene Statistiken der
 Live-Leistungsentitäten.
 
-Laut smart1-Kundeninformation hält das Portal ab dem 1. Januar 2027 für Anlagen
-ohne aktives Premium-Abo die 5-Minuten-Detaildaten zwölf Monate vor. Die
+Laut smart1-Kundeninformation und anschließender Klarstellung beträgt die
+Aufbewahrungsfrist für 5-Minuten-Detaildaten ab dem 1. Januar 2027 sowohl ohne
+Premium-Abo als auch mit Portal Premium Basic zwölf Monate. Historische
+PV-Tageswerte sollen laut smart1 auch nach Ablauf der Premium-Basic-Lizenz
+abrufbar bleiben; dies wurde noch nicht praktisch bestätigt. Die
 Integration fragt bis zu 365 Tage Historie ab, soweit das Portal die Daten
 noch über die API bereitstellt. Monats- und Jahreswerte liefern nicht die
 für Stundenstatistiken nötigen Details. Bereits in Home Assistant importierte
